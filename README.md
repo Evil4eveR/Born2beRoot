@@ -86,7 +86,5 @@ Generate the signature of your virtual disk for the `signature.txt` file:
 * [UFW Guide](https://help.ubuntu.com/community/UFW): Simple firewall configuration basics.
 * [Sudoers Manual](https://man7.org/linux/man-pages/man5/sudoers.5.html): Rules for defining sudo privileges.
 
-### AI Usage
-AI (Gemini) was utilized during this project for the following specific tasks:
-* **Script Debugging:** Assisted in troubleshooting the `monitoring.sh` script, specifically resolving issues where the `wall` command produced no visible output and refining the `awk` commands for disk usage calculation.
-* **Technical Explanations:** Used to clarify the conceptual differences between `apt` and `aptitude` to prepare for the oral defense.
+### The Sabject document
+[Born2beroot.pdf](https://cdn.intra.42.fr/pdf/pdf/197914/en.subject.pdf)
